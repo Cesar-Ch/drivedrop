@@ -1,5 +1,5 @@
 <script>
-  const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxWftExadzXDKM7aGI0gwNMrpjM91112_cwDiAF6f4b3WH0ITRq1faiehyzPclL1vY4/exec'
+  const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz_xD1JAEFsdUhno8ksILWIQt5jyua9AixFYr_fmo68uPqVbgTJKzM-gepw1XXRcV-3Zg/exec'
 
   let files = $state([])
   let isDragging = $state(false)
